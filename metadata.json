@@ -1,0 +1,6 @@
+{
+  "name": "macOS Web OS",
+  "description": "An immersive macOS desktop interface with window management, virtual desktops, Mission Control, Dock, Spotlight, Control Center, and macOS apps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
